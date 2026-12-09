@@ -1,0 +1,17 @@
+#N canvas 571 142 1010 835 10;
+#N canvas 1 78 450 250 (subpatch) 0;
+#X array \$0display 256 float 2;
+#X coords 0 1 256 0 640 48 2 0 0;
+#X restore 101 115 graph;
+#X obj 101 101 cnv 10 400 12 empty \$0fn empty 2 7 0 14 #fcfcfc #606060 0;
+#X obj 802 191 outlet;
+#X obj 802 67 loadbang;
+#X obj 801 122 \$0;
+#X msg 828 97 bang;
+#X text 488 35 editor for spectral delay display;
+#X msg 800 158 symbol \$1display;
+#X connect 3 0 4 0;
+#X connect 4 0 7 0;
+#X connect 5 0 4 0;
+#X connect 7 0 2 0;
+#X coords 0 -1 1 1 642 64 2 100 100;

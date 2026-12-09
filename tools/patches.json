@@ -1,0 +1,306 @@
+{
+ "MbReverb": {
+  "source": "pd/mnb_instruments_wip/instruments/reverb3s.pd",
+  "description": "Stereo reverb (reverb3s: Pd's rev3~ with a size control). A Size, B Damping, C Liveness, D Crossover",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Size",
+    "canvas": [
+     "reverb3s"
+    ],
+    "control": "size",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "owl": "B",
+    "name": "Damping",
+    "canvas": [
+     "reverb3s"
+    ],
+    "control": "damping",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "owl": "C",
+    "name": "Liveness",
+    "canvas": [
+     "reverb3s"
+    ],
+    "control": "liveness",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "owl": "D",
+    "name": "Crossover",
+    "canvas": [
+     "reverb3s"
+    ],
+    "control": "crossover",
+    "min": 0,
+    "max": 1
+   }
+  ]
+ },
+ "MbPhaser": {
+  "source": "pd/mnb_instruments_wip/instruments/phaser1m.pd",
+  "description": "Phaser (phaser1m, from the Pd documentation's phaser). A Rate 0.05 to 5 Hz",
+  "input": [
+   [
+    "#0",
+    0
+   ]
+  ],
+  "params": [
+   {
+    "owl": "A",
+    "name": "Rate",
+    "canvas": [
+     "phaser1"
+    ],
+    "control": "spd",
+    "min": 0.05,
+    "max": 5
+   }
+  ]
+ },
+ "MbAutoPan": {
+  "source": "pd/mnb_instruments_wip/instruments/autopan1.pd",
+  "description": "Auto-panner (autopan1). A Rate 0.1 to 30 Hz, B Depth",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Rate",
+    "canvas": [
+     "autopan"
+    ],
+    "control": "lfo",
+    "min": 0.1,
+    "max": 30
+   },
+   {
+    "owl": "B",
+    "name": "Depth",
+    "canvas": [
+     "autopan"
+    ],
+    "control": "dp",
+    "min": 0,
+    "max": 0.5
+   }
+  ]
+ },
+ "MbNoiseFilter": {
+  "source": "pd/mnb_instruments_wip/instruments/noisefilter1.pd",
+  "description": "Filtered noise pulses (noisefilter1). A Rate (150 to 15 ms between pulses), B Resonance, C Envelope (filter), D Modulation",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Rate",
+    "canvas": [
+     "noisefilter"
+    ],
+    "control": "rate",
+    "min": 150,
+    "max": 15
+   },
+   {
+    "owl": "B",
+    "name": "Resonance",
+    "canvas": [
+     "noisefilter"
+    ],
+    "control": "resonance",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "owl": "C",
+    "name": "Envelope",
+    "canvas": [
+     "noisefilter"
+    ],
+    "control": "filter_env",
+    "min": 0,
+    "max": -10000
+   },
+   {
+    "owl": "D",
+    "name": "Modulation",
+    "canvas": [
+     "noisefilter"
+    ],
+    "control": "mod_adjust",
+    "min": 1,
+    "max": 3
+   }
+  ]
+ },
+ "MbHihat": {
+  "source": "pd/mnb_instruments_wip/instruments/ahihat2v.pd",
+  "description": "Hi-hat from a sum of square waves (ahihat2v), MIDI notes. A Decay 1 to 5000 ms, B Tune",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Decay",
+    "canvas": [
+     "ahihat2"
+    ],
+    "control": "dec",
+    "min": 1.27,
+    "max": 5000
+   },
+   {
+    "owl": "B",
+    "name": "Tune",
+    "canvas": [
+     "ahihat2"
+    ],
+    "control": "tun",
+    "min": 0,
+    "max": 2
+   }
+  ]
+ },
+ "MbKick": {
+  "source": "pd/mnb_instruments_wip/instruments/akick2.pd",
+  "description": "909-ish kick drum (akick2), MIDI notes. A Pitch (MIDI note), B Decay 10 to 800 ms, C Sweep (start pitch, MIDI note), D Drive",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Pitch",
+    "canvas": [
+     "akick2"
+    ],
+    "control": "p",
+    "min": 0,
+    "max": 64
+   },
+   {
+    "owl": "B",
+    "name": "Decay",
+    "canvas": [
+     "akick2"
+    ],
+    "control": "dec",
+    "min": 10,
+    "max": 800
+   },
+   {
+    "owl": "C",
+    "name": "Sweep",
+    "canvas": [
+     "akick2"
+    ],
+    "control": "pam",
+    "min": 0,
+    "max": 127
+   },
+   {
+    "owl": "D",
+    "name": "Drive",
+    "canvas": [
+     "akick2"
+    ],
+    "control": "dz",
+    "min": 1,
+    "max": 5
+   }
+  ]
+ },
+ "MbElectroPerc": {
+  "source": "pd/mnb_instruments_wip/instruments/electroperc1.pd",
+  "description": "Electronic percussion (electroperc1), MIDI notes. A Pitch 0 to 8000, B Decay 2 to 999 ms, C Modulation 0 to 8000, D Noise 0 to 99 (the second voice)",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Pitch",
+    "canvas": [
+     "electroperc"
+    ],
+    "control": "pitch",
+    "min": 0,
+    "max": 8000
+   },
+   {
+    "owl": "B",
+    "name": "Decay",
+    "canvas": [
+     "electroperc"
+    ],
+    "control": "decay",
+    "min": 2,
+    "max": 999
+   },
+   {
+    "owl": "C",
+    "name": "Modulation",
+    "canvas": [
+     "electroperc"
+    ],
+    "control": "mod",
+    "min": 0,
+    "max": 8000
+   },
+   {
+    "owl": "D",
+    "name": "Noise",
+    "canvas": [
+     "electroperc"
+    ],
+    "control": "noise",
+    "min": 0,
+    "max": 99
+   }
+  ]
+ },
+ "MbSprayLoops": {
+  "source": "genmusic/sprayloops/sprayloops.pd",
+  "description": "Generative piece (sprayloops) through two beat delays. A Feedback and B Mix of the first delay, C Feedback and D Mix of the second",
+  "params": [
+   {
+    "owl": "A",
+    "name": "Feedback",
+    "canvas": [
+     "beatdelay1"
+    ],
+    "control": "fb",
+    "min": 0,
+    "max": 0.95
+   },
+   {
+    "owl": "B",
+    "name": "Mix",
+    "canvas": [
+     "beatdelay1"
+    ],
+    "control": "d/w",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "owl": "C",
+    "name": "Feedback2",
+    "canvas": [
+     "beatdelay2s"
+    ],
+    "control": "fb",
+    "min": 0,
+    "max": 0.95
+   },
+   {
+    "owl": "D",
+    "name": "Mix2",
+    "canvas": [
+     "beatdelay2s"
+    ],
+    "control": "d/w",
+    "min": 0,
+    "max": 1
+   }
+  ]
+ }
+}
