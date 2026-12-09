@@ -37,7 +37,7 @@ The defaults are the controls' saved values, unless a row gives one.
 Notes:
 
 - **MIDI**: MbHihat, MbKick and MbElectroPerc play from `[notein]`. Their pdlang builds need OwlProgram's MIDI input
-  for pdlang (`feature/pdlang-midi-in`), which is not yet tested on a device.
+  for pdlang (`feature/pdlang`), which is not yet tested on a device.
 - **Not yet checked by ear**: the knob ranges are the controls' own; listen to each patch before publishing.
 - **Next**: more of the instruments and generative pieces that compile (below), a Push mapping for the drum
   synths' trigger buttons, and the device runs.

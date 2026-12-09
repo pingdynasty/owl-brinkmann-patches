@@ -1,4 +1,4 @@
-# owl-brinkmann
+# owl-brinkmann-patches
 
 Martin Brinkmann's Pure Data patches ([generative music](https://www.martin-brinkmann.de/generativemusic.html),
 [pd patches](https://www.martin-brinkmann.de/pd-patches.html)), and OWL versions of some of them: effects,
@@ -28,7 +28,7 @@ bigger patch) get an `[adc~]` wired to it. Build a folder with OwlProgram:
     make PATCHSOURCE=patches/MbReverb HEAVY=MbReverb PATCHNAME=MbReverb patch                      # hvcc
 
 Most of the patches build only with pdlang (`STATUS.md`), so this collection depends on the pdlang release, and
-OwlProgram's pdlang support (`feature/pdlang`; MIDI input: `feature/pdlang-midi-in`).
+OwlProgram's pdlang support (`feature/pdlang`).
 
 ## Licence
 
