@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make OWL versions of Martin Brinkmann's patches: the original patch with @owl receives added.
 
-Each OWL parameter is a [r <Name> @owl <A..H> @min <min> @max <max> @default <default>] receive, through [change],
+Each OWL parameter is a [r <Name> @owl <A..H> <min> <max> <default>] receive, through [change],
 into the inlet of one of the patch's own controls (a slider, number box, toggle or radio), which then does what the
 control does in Pd. A bang control ([bng]) is mapped to a button (Push, B1 ..), through [sel 1]: a press bangs it. Nothing of the original is removed, so the patch still runs and looks the same in Pd.
 
@@ -123,7 +123,7 @@ def generate(name, spec):
         counts[cid] += 2
         x, y = 10, 10 + 25 * len(inserts.get(canv[cid]["end"], []))
         # a button bangs the control when pressed; a parameter sends its value when it changes
-        new = ["#X obj %d %d r %s @owl %s @min %g @max %g @default %g" % (x, y, p["name"], p["owl"], p["min"], p["max"], p["default"]),
+        new = ["#X obj %d %d r %s @owl %s %g %g %g" % (x, y, p["name"], p["owl"], p["min"], p["max"], p["default"]),
                "#X obj %d %d %s" % (x, y + 12, "sel 1" if cls == "bng" else "change"),
                "#X connect %d 0 %d 0" % (n, n + 1),
                "#X connect %d 0 %d 0" % (n + 1, target)]

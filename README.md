@@ -19,7 +19,7 @@ drum and percussion synths played from MIDI, and generative pieces, with up to f
 ## OWL patches
 
 Nothing of the original is removed: each knob is an `@owl` receive named for what it does, with the control's range
-and its saved value as the default, `[r Size @owl A @min 0 @max 1 @default 0.38]`, through `[change]` into the
+and its saved value as the default, `[r Size @owl A 0 1 0.38]`, through `[change]` into the
 inlet of one of the patch's own sliders or number boxes, which then does what it does in Pd. The patch still runs
 and looks the same in Pd. Instruments whose input is a sub-patch `[inlet~]` (they are made to be copied into a
 bigger patch) get an `[adc~]` wired to it. Build a folder with OwlProgram:

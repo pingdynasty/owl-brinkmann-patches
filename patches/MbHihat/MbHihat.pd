@@ -229,11 +229,11 @@
 #X connect 24 0 17 0;
 #X connect 25 0 15 0;
 #X coords 0 -1 1 1 160 40 1 100 100;
-#X obj 10 10 r Decay @owl A @min 1.27 @max 5000 @default 138.678;
+#X obj 10 10 r Decay @owl A 1.27 5000 138.678;
 #X obj 10 22 change;
 #X connect 26 0 27 0;
 #X connect 27 0 8 0;
-#X obj 10 110 r Tune @owl B @min 0 @max 2 @default 0.409449;
+#X obj 10 110 r Tune @owl B 0 2 0.409449;
 #X obj 10 122 change;
 #X connect 28 0 29 0;
 #X connect 29 0 21 0;
